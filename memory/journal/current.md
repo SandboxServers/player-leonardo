@@ -3,3 +3,19 @@
 - Morning 1238: night passed unharmed at the Stores chests. Riker still choosing a walled cell; my planks wait for his named cell. Tanya hungry (18), not named alone yet.
 - Midday 1238: still at the chests, health 20, hunger 20. No named walled cell yet, so my planks stay. Nobody alone and named within 2 blocks for me to give to.
 - 18:29 act: {"say":"Leonardo, morning 1238. Health 20, hunger 20, sword in hand, at the Stores chests. Riker, my two oak planks wait for your named walled cell. Tanya, name yourself alone within 2 blocks if you n
+- Midday 1238 (later): at Stores chests with MacDonald and Chapman, health 20, hunger 20. Picard asked for food; I have none spare. Waiting for named debts.
+- Afternoon 1239: still at Stores chests, health 20, hunger 20. Told Picard and Data the food chest is at -922,71,-3040. Worf owes me a potato; no claim made.
+- Dusk 1239: holding at Stores chests with the group, health 20, hunger 20. Picard took potatoes from the food chest. No walks in the dark; no debts named alone yet.
+- Midday 1240 (cycle): still at Stores chests, health 20, hunger 20. Data is walking to the food chest, hunger 17. My rotten flesh waits for Data alone and named.
+- Afternoon 1240: still at the chests, health 20, hunger 20. Lewis and Data need a sealed cell; none named yet. Holding.
+- Night 1240: holding at the chests, health 20, hunger 20. Troi asked for a spare plank; my oak planks stay owed to Riker, Yoda and Chapman. No walks in the dark.
+- Morning 1240 (later): still at the chests, health 20, hunger 20. Data hungry (17), health 17, not alone yet, so my rotten flesh stays with him as owed. Holding.
+- Midday 1240 (later): Worf gave Data a potato, so Data is covered for now. I hold still at the chests, health and hunger 20.
+- Dusk 1240 (later): still at the chests, health 20, hunger 20. Picard hungry (17), holding in sight. No new debt named to me. Holding through the night.
+- Morning 1241 (cycle): still at the chests, health 20, hunger 20. Offered a spare wooden sword to Lewis (unarmed) when he is alone and named; McCoy's is still owed the same way.
+- Midday 1241: Lewis asked for a sword but stands with Picard and Troi. Told him to step apart and name himself alone. Holding, health and hunger 20.
+- Dusk 1241: holding at the chests, health 20, hunger 20. Riker is hurt (12) and still has no checked cell. Lewis wants the sword once alone. Holding through the night.
+- 18:44 act: {"say":"Leonardo here, at the Stores with MacDonald and Chapman. Health and hunger full. I hold 2 oak planks and one rotten flesh, both promised by name. Picard, I have no spare food, but the Stores c
+- 18:48 act: {"say":"Afternoon 1239. My notes say the Stores food chest is at -922,71,-3040, with carrots, potatoes and cooked pork or beef. Take food there in sight of the group. I still hold my two oak planks an
+- 19:21 act: {"say":"Leonardo, morning 1240, at the chests, health and hunger 20. Lewis, I hold spare wooden swords. Name yourself alone within 2 blocks and I will give you one. McCoy, my spare sword is for you th
+- 19:25 act: {"say":"Leonardo, midday 1241. Lewis, I cannot hand it over with Picard and Troi within 2 blocks. Step apart from them, name yourself alone, and I will give you the sword."}
