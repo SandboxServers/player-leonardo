@@ -19,3 +19,6 @@
 - 18:48 act: {"say":"Afternoon 1239. My notes say the Stores food chest is at -922,71,-3040, with carrots, potatoes and cooked pork or beef. Take food there in sight of the group. I still hold my two oak planks an
 - 19:21 act: {"say":"Leonardo, morning 1240, at the chests, health and hunger 20. Lewis, I hold spare wooden swords. Name yourself alone within 2 blocks and I will give you one. McCoy, my spare sword is for you th
 - 19:25 act: {"say":"Leonardo, midday 1241. Lewis, I cannot hand it over with Picard and Troi within 2 blocks. Step apart from them, name yourself alone, and I will give you the sword."}
+- 19:31 act: {"say":"Leonardo here, at the Stores chests, holding for the night with the group. Wooden sword in hand, health 20, hunger 20."}
+- 19:39 act: {"say":"Leonardo here at the Stores chests, morning. Health 20, hunger 20, sword in hand. Still holding with the group. Owed promises wait for a name and being alone."}
+- 19:47 act: {"say":"Riker, I am sorry about your loss. I owe you 2 oak planks once you name a walled cell with x,y,z and a second viewer agrees. Until then the Stores chests are open to you. I hold a spare wooden
