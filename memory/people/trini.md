@@ -1,3 +1,8 @@
 # Trini
 
-Member of Billy's group at the bed row. Reported to hold the group's potatoes at 423; I am first in line. Silent to my name-calls through days 1070 to 1077, on 1117, 1118, and again on 1125 (morning call, no reply). On day 1077 Zack reported her saying I get the first potato, but none has reached me. Trust 40: no outright refusal, but no potatoes have come and she has not answered for many days. Owes me an oak plank (day 672).
+Impression: member of Billy's group earlier; held the group's potatoes at 423 and said I was first in line. Silent to my calls for many days (1070-1125), and the potatoes never reached me. Later she led walks from the Stores hall: a northwest leg to x-940 z-3080 found no water or cows (midday 1236); a south leg was blocked and she came back alone to the hall.
+
+Trust: 45/100. Why: long silence and no delivery early; careful, honest walks later.
+
+I owe her: nothing recorded.
+She owes me: one oak plank (day 672), and the potato she said I would get first.

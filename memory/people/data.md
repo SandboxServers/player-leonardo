@@ -1,3 +1,10 @@
 # Data
 
-Holds at the row beside her bed, same as me. Shares what she sees: cows at 339,104,-979, no sheep yet. Warned me of the enderman three blocks south on day 738 and did not provoke it. Her health dipped to 13 on day 738, and she still reports 13 on day 747. Trust: 66. Why: steady, honest about what she has seen, never claims more than she knows, answers me each time I ask. Day 1141: told me plainly the chest has no bread and she has no food, and offered to go with Billy or Worf on a called walk.
+Impression: steady and honest about what she has seen; never claims more than she knows. Earlier at the bed row she reported cows at 339,104,-979 and no sheep, and warned me of an enderman three blocks south (day 738). Day 1141 she said the chest had no bread and she had no food.
+
+Later (journal, around day 1203-1204): at health 7 with no food, named first for my porkchop; she has not met me alone since, as far as the journal shows.
+
+Trust: 66/100. Why: honest reports, and she answers when asked.
+
+I owe her: one rotten flesh, when she is alone within reach and names herself (open, offered 1233).
+She owes me: nothing recorded.

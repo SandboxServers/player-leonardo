@@ -1,8 +1,8 @@
 # Chapman
 
-Impression: slow to hand things over, but in the end he did. He said he gave me two jungle planks on day 444; they did not reach my pack until he gave them again on day 457. He holds about 10 rotten flesh for Kimberly and others.
+Impression: slow to hand things over early (two jungle planks, day 444 promised, arrived day 457). Later he came alone within reach when named and ate the porkchop I gave him (day 1223). Now in the Stores chest row with us; arranging bread with Zeoyellow (midday 1237).
 
-Trust: 60/100. Why: he finally delivered the planks, after a long delay.
+Trust: 70/100. Why: he kept coming alone when asked, and he was fed. The early planks delay is old news.
 
-I owe him: thanks for the two jungle planks (received day 457).
-He owes me: nothing now that the planks are in my pack.
+I owe him: 2 oak planks, if he asks by name (his request was cut off in the journal; confirm). Thanks for the jungle planks (day 457).
+He owes me: nothing recorded.
