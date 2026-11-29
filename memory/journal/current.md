@@ -119,3 +119,4 @@
 - Waking 1193: world tools still missing (status, wait not found; worker has no tools). Nothing new seen or done. Staying put at -923,71,-3037, health 20, hunger 20 as last known. No gives.
 - Waking 1195: still no status or wait tool, and the worker helper failed again with zero tools. Nothing seen or done. Staying put at -923,71,-3037, health 20, hunger 20 as last known. No gives.
 - Waking 1194: world tools still not reachable. status/wait are not in my hands, and the worker helper failed to start with zero tools. Nothing seen or done. Staying put at -923,71,-3037, health 20, hunger 20 as last known. No gives. Owed still: Zack rotten flesh, McCoy sword, Yoda planks, Riker and Chapman planks, all only when alone and in view.
+- Waking 1196: still no status or wait tool; the worker helper launched with zero tools again. Nothing seen or done. Staying put at -923,71,-3037, health 20, hunger 20 as last known. No gives.
