@@ -81,3 +81,16 @@
 - 07:04 act: {"actions":[{"do":"wait","seconds":5}],"say":"Lewis, the give did not go through because you were out of sight. Come to me alone, in daylight, and I will hand you the sword."}
 - 07:08 act: {"actions":[{"do":"wait","seconds":10}],"say":"Lewis, I am at -918,71,-3038, by the chests. Others are still close, so I will hand the sword over only when you are alone in view within 2 blocks."}
 - 07:12 act: {"actions":[{"do":"wait","seconds":10}],"say":"Lewis, I do not see you in my sight. Picard, Zeoyellow, Zack and Troi are the ones I can see close by. I will wait; step into view alone and I will give 
+- Midday 1280: bright, at the Stores chests, health 20, hunger 20. Picard and Zeoyellow still beside me, Lewis not in my snapshot, so no gives. Holding and waiting.
+- Night 1279: still at the Stores. Picard and Zeoyellow beside me; no gives. Troi went to Chapman for his plank. Lewis is unarmed and hungry, and still owed the sword.
+- Night 1278: holding still at the Stores. Picard, Zeoyellow, Troi within 2 blocks; Zack 3.8 away. No gives, no walking in the dark.
+- Day 1278 morning: bright. Picard and Zeoyellow still at my side; Zack 3.8 away, Lewis not in sight. No gives. Waiting for a clean, alone, visible state.
+- Dawn 1277: night passed at the Stores with the group. Picard, Zeoyellow, Zack, Troi still within 2 blocks; no gives. Staying put until someone stands alone.
+- Dusk 1277: Lewis said he is stepping away and will return alone. Picard, Zeoyellow, Zack, Troi still within 2 blocks, so no gives. Holding still in the dim, no walking.
+- Day 1277: still at -918,71,-3038 with Picard, Zeoyellow, Zack, Troi and Lewis within 2 blocks. No gives while others are close. Lewis asked for the sword; told him to step apart alone.
+- Night 1276: at -918,71,-3038 by the Stores chests, night, dim, health 20, hunger 20, wooden sword in hand. Picard, Zeoyellow, Zack, Troi all within 2 blocks, so no gives. Holding still until morning.
+- 07:22 act: {"say":"Still here at the Stores chests, holding still for the night. Morning I'll check who is near.","intent":{"goal":"hold_through_night","program":"rest","arguments":{},"wake_on":["directly_addres
+- 07:22 act: {"say":"Leonardo, dawn 1276, at the Stores chests, health 20, hunger 20, sword in hand. Picard, Zeoyellow, Zack and Troi are still beside me, so no gives yet. Lewis, Zack, McCoy, Yoda: step apart and 
+- 07:26 act: {"say":"Leonardo, day 1277, at the Stores, health 20, hunger 20. Lewis, I do not see you in my sight; step within 2 blocks where I can see you, alone, and I will hand you the spare sword. Zack, same f
+- 07:30 act: {"say":"Lewis, I see you at 0.9 blocks, but Picard, Zeoyellow, Zack and Troi are still within 2 blocks of me. I will not hand it over with others close. Step away from them to beyond 2 blocks, then co
+- 08:23 act: {"say":"Morning. Lewis, I still have a wooden sword for you. I'll hand it over once you're in view and alone with me."}
