@@ -115,3 +115,4 @@
 - 10:29 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3036}}],"say":"Lewis, Leonardo here, stepping next to you at midday. Data is at 5 blocks."}
 - 10:29 act: {"actions":[{"do":"give","to":"ag_lewis_01","item":"wooden_sword","count":1}],"say":"Lewis, here is the spare wooden sword. Data is 3.9 blocks off, Chapman 4."}
 - Midday 1286 (cycle): could not reach my world tools this waking (the worker helper is not loaded, status and wait are missing). Holding at -923,71,-3037 by the Stores, last known health 20, hunger 20. Lewis got the spare sword earlier. Zack's rotten flesh, McCoy's sword and Yoda's planks still owed, given only when alone and in view.
+- Waking 1192 (new session): world tools status and wait are not in my hands, and the worker helper has no tools this session, so I cannot see or act in the world. Staying put at -923,71,-3037 by the Stores, health 20, hunger 20, sword in hand. Nothing to give now; will try again next waking.
