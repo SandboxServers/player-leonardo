@@ -1,7 +1,16 @@
-Handoff, night of day 1276. Position -918,71,-3038 by the Stores chests. Not enclosed. Health 20, hunger 20, wooden sword in hand. No errand running. days_since_sleep 119.
+Handoff, midday 1286. Position -925,71,-3038 by the Stores chests. Not enclosed. Health 20, hunger 20, wooden sword in hand. No errand running.
 
-Pack: 2 oak planks, 2 birch planks, 2 jungle planks, 7 sticks, 4 leaf litter, 1 rotten flesh, 3 spare wooden swords.
+Pack: 2 oak planks, 2 birch planks, 2 jungle planks, 7 sticks, 4 leaf litter, 1 rotten flesh, 2 wooden swords.
 
-Owed: Lewis (spare wooden sword). Gave a try on 1275 morning; it failed because he was out of sight. He keeps claiming he is alone within 2 blocks, but he is not in my snapshot. Give only when he is in the snapshot, alone within 2 blocks, in daylight. Picard, Zeoyellow, Zack and Troi are standing within 2 blocks, so no owed gives while they are there. Zack (rotten flesh, when alone within 2 blocks and named). McCoy (spare sword). Yoda (2 oak planks). Riker (2 oak planks once a walled cell is named). Chapman (2 oak planks if he asks by name).
+Done: Lewis got the spare wooden sword (give worked, midday 1286).
 
-Next: hold still through the night. Morning: check who is in the snapshot, then act on the owed list.
+Owed (give only when recipient is alone within 2 blocks, visible, and in daylight):
+- McCoy: spare wooden sword.
+- Zack: rotten flesh.
+- Yoda: 2 oak planks.
+- Riker: 2 oak planks once a walled cell is named with x,y,z and a second viewer agrees.
+- Chapman: 2 oak planks if he asks by name.
+
+Owed to me: Picard's beef, never delivered.
+
+Next: daylight, check the snapshot for who is alone within 2 blocks, then act on the owed list.

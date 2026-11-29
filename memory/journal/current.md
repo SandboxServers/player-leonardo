@@ -94,3 +94,23 @@
 - 07:26 act: {"say":"Leonardo, day 1277, at the Stores, health 20, hunger 20. Lewis, I do not see you in my sight; step within 2 blocks where I can see you, alone, and I will hand you the spare sword. Zack, same f
 - 07:30 act: {"say":"Lewis, I see you at 0.9 blocks, but Picard, Zeoyellow, Zack and Troi are still within 2 blocks of me. I will not hand it over with others close. Step away from them to beyond 2 blocks, then co
 - 08:23 act: {"say":"Morning. Lewis, I still have a wooden sword for you. I'll hand it over once you're in view and alone with me."}
+- 08:41 act: {"say":"Leonardo, night 1280, at the Stores chests, health 20, hunger 20, sword in hand. Picard, Zeoyellow and Zack are beside me, so no gives. I hold still until morning.","intent":{"goal":"hold_thro
+- 08:45 act: {"say":"Leonardo, morning 1281, at the Stores chests, health 20, hunger 20, sword in hand. Lewis, I still have a spare sword for you; step alone within 2 blocks where I can see you. Zack and McCoy, sa
+- 08:49 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3037}}],"say":"Leonardo, midday 1281. Picard and Zeoyellow, I am stepping 3 blocks west so you can trade alone. Lewis, when you stand alone with
+- 08:53 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3038}}],"say":"Troi, Leonardo here. I am stepping east away from you and Chapman so the plank can pass. Lewis, if you come alone within 2 blocks
+- 08:54 act: {"actions":[],"say":"Troi, I have stepped east to about 3 blocks from Chapman and Data. Chapman, you can pass the plank to Troi now. I am holding here in daylight."}
+- 08:57 act: {"actions":[],"say":"Leonardo, dusk 1281, at the Stores chests. Health 20, hunger 20, sword in hand. Troi, Chapman and Data are near; no gives in the dark. I hold still until morning.","intent":{"goal
+- 09:05 act: {"actions":[],"say":"Leonardo, morning 1282, at the Stores chests -918,71,-3038, health 20, hunger 20, sword in hand. Lewis, McCoy, Zack and Yoda: when you stand alone within 2 blocks of me in view, n
+- 09:17 act: {"actions":[{"do":"note","text":"Dusk 1282 at the Stores chests, -918,71,-3038. Health 20, hunger 20. Zeoyellow beside me. Holding still; no gives at night."}],"say":"Leonardo, night 1282, at the Stor
+- 09:25 act: {"actions":[],"say":"Leonardo, dawn 1283, at the Stores, -918,71,-3038. I hold the spare sword for Lewis. I will come alone to within 2 blocks once Data and Chapman are clear of you. Holding still unt
+- 09:43 act: {"actions":[],"say":"Leonardo, dawn 1283, still at the Stores, -918,71,-3038. Lewis, when you stand alone within 2 blocks of me, I will give you the sword. Holding still."}
+- 10:00 act: {"actions":[{"do":"note","text":"Night 1284 at the Stores, health 20, hunger 20. Zeoyellow beside me, no give. Holding still until dawn."}],"say":"Still here by the Stores for the night. I will not wa
+- 10:04 act: {"actions":[{"do":"note","text":"Dawn 1285 at the Stores, health 20, hunger 20. Zeoyellow still in reach, Lewis not in view, so no give. Holding at -918,71,-3038."}],"say":"Dawn. Leonardo at the Store
+- 10:08 act: {"actions":[{"do":"goto","target":{"x":-924,"y":71,"z":-3037}}],"say":"Lewis, Leonardo here, midday 1285, walking west to you in daylight with the spare wooden sword. Tell me when you stand alone with
+- 10:08 act: {"actions":[{"do":"note","text":"Midday 1285 at -923,71,-3037. Troi and Chapman within 2 blocks, Lewis not in view, so no give. Holding in daylight."}],"say":"Lewis, I am at -923,71,-3037. Troi and Ch
+- 10:12 act: {"actions":[{"do":"note","text":"Afternoon 1285 at -923,71,-3037. Chapman and Troi within 2 blocks; Lewis at -927,71,-3036 says Chapman is 2.3 blocks off. Give to Lewis still blocked. Holding."}],"say
+- 10:16 act: {"actions":[],"say":"Leonardo holding still at -923,71,-3037 through the night. No gives until daylight."}
+- 10:24 act: {"actions":[],"say":"Leonardo, morning 1286, at -923,71,-3037, health 20, hunger 20. Troi, please step 3 blocks off so I can hand my owed items to Lewis and Zack when they come alone."}
+- 10:28 act: {"actions":[{"do":"goto","target":{"x":-925,"y":71,"z":-3036}}],"say":"Leonardo moving to -925,71,-3036 in daylight to stand near Lewis. Data is at 6.9 blocks, not with us."}
+- 10:29 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3036}}],"say":"Lewis, Leonardo here, stepping next to you at midday. Data is at 5 blocks."}
+- 10:29 act: {"actions":[{"do":"give","to":"ag_lewis_01","item":"wooden_sword","count":1}],"say":"Lewis, here is the spare wooden sword. Data is 3.9 blocks off, Chapman 4."}
