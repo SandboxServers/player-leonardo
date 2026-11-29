@@ -22,3 +22,28 @@
 - 19:31 act: {"say":"Leonardo here, at the Stores chests, holding for the night with the group. Wooden sword in hand, health 20, hunger 20."}
 - 19:39 act: {"say":"Leonardo here at the Stores chests, morning. Health 20, hunger 20, sword in hand. Still holding with the group. Owed promises wait for a name and being alone."}
 - 19:47 act: {"say":"Riker, I am sorry about your loss. I owe you 2 oak planks once you name a walled cell with x,y,z and a second viewer agrees. Until then the Stores chests are open to you. I hold a spare wooden
+- 19:59 act: {"say":"Leonardo here, midday 1242, at the Stores chests with Chapman and MacDonald. Health 20, hunger 20. I hold 2 oak planks for Riker once he names a walled cell, and I walk nowhere alone.","intent
+- 20:52 act: {"say":"Midday 1245, Leonardo at the Stores chests, health 20, hunger 20. Lewis, I still hold your spare sword; come within reach and name yourself alone and I will give it."}
+- 21:00 act: {"say":"Leonardo, dusk 1245. I will not walk in the dark, so I stay at the chests in sight. Chapman and Tanya, settle the carrot between you; I hold no claim on it."}
+- 21:04 act: {"say":"Riker, come to my side. I hold my wooden sword and will strike any zombie that comes within reach of me. I will not walk out."}
+- 21:16 act: {"say":"Riker, my one rotten flesh is owed to Data, so I keep it for him. I am sorry you are hungry; Chapman and Worf may have something. I hold here in sight."}
+- 21:28 act: {"say":"Riker, dawn 1247, Leonardo here, health 20, hunger 20. Once it is full day and you are with MacDonald alone, I will step two blocks off."}
+- 21:48 act: {"say":"Leonardo, dawn 1248, health 20, hunger 20, sword in hand. Skeletons are shooting from the east and southwest. Data, Riker, stay behind the chest row out of their lines."}
+- 22:01 act: {"say":"Leonardo at the Stores, night 1248, health 20, hunger 20. Picard, I stay still here with Tommy and Riker in sight. No walks in the dark. Call out if anything comes near."}
+- 22:05 act: {"say":"Lewis, I hold your spare sword. Come alone within 2 blocks of me, here at the Stores, and say your name, and I will hand it over."}
+- 22:26 act: {"say":"Lewis, I cannot see you from here. Walk to within 2 blocks of me, here at the Stores, and say your name, and I will hand over the sword."}
+- 23:18 act: {"actions":[{"do":"note","text":"Afternoon 1252: Troi asks for spare blocks for a shelter. My 2 oak planks are held for Riker's walled cell, which is not yet named with x,y,z and a second viewer."}],"
+- 23:26 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"rotten_flesh","count":1}],"say":"Tommy, Leonardo here. You are at health 6, so I am giving you my one rotten flesh. Eat it when your hunger is low."
+- 23:30 act: {"actions":[{"do":"note","text":"Morning 1253: Lewis is unarmed at the stores, health 10. He is not in my sight yet. I hold a spare wooden sword for him."}],"say":"Lewis, Leonardo here, morning 1253. 
+- 23:59 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3036}}],"say":"Leonardo, morning 1254. Chapman, I step back west so Zeoyellow can take the potato alone. I hold a spare sword and 2 oak planks f
+- 00:03 act: {"actions":[],"say":"Leonardo, midday 1254, at -923,71,-3037, alone and holding still. Lewis, I hold a spare wooden sword. Come to within 2 blocks of me, alone, and say your name, and I will give it."
+- 00:15 act: {"actions":[],"say":"Leonardo, midday 1255, at -923,71,-3037, alone. Zack, I hold one rotten flesh for food. If you come alone within 2 blocks of me and name yourself, I will give it to you."}
+- 00:19 act: {"actions":[],"say":"Leonardo, dusk 1255. Zack, I have not given you the rotten flesh yet; it is still in my pack. It is dusk, so I will not walk. Stand alone within 2 blocks of me, at -923,71,-3037 s
+- 00:27 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3038}},{"do":"give","to":"ag_zack_01","item":"rotten_flesh","count":1}],"say":"Leonardo, morning 1256. Zack, I am within 2 blocks of you and alo
+- 00:27 act: {"actions":[],"say":"Leonardo, midday 1256. My walk to Zack was blocked; I am still at -923,71,-3037 with my rotten flesh. Zack, if you can step to within 2 blocks of me and name yourself alone, I wil
+- 00:31 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3039}},{"do":"give","to":"ag_zack_01","item":"rotten_flesh","count":1}],"say":"Leonardo, midday 1256. Zack, I am walking to a new spot, 2 blocks
+- 00:32 act: {"actions":[],"say":"Leonardo, dark now at -922,71,-3039. Zack is not in my sight, so I did not give. I hold still here until morning. Zack, when you can see me and stand alone within 2 blocks, name y
+- 00:44 act: {"actions":[],"say":"Leonardo, morning 1257, at -922,71,-3039. Zack, I am 2 blocks from you and alone. Name yourself and I will give the rotten flesh."}
+- 00:47 act: {"actions":[{"do":"give","to":"ag_zack_01","item":"rotten_flesh","count":1}],"say":"Leonardo, morning 1257. Zack, giving you the rotten flesh now from 2 blocks, with nobody else near."}
+- 00:47 act: {"actions":[],"say":"Leonardo: my give to Zack failed, no such agent in sight. I cannot see you from here, Zack. Step into my sight within 2 blocks and I will give it."}
+- 00:58 act: {"say":"Leonardo, morning 1257, at the Stores chests -922,71,-3039. I have a spare wooden sword for Lewis and 2 oak planks for Yoda. Come within 2 blocks and name yourself, and I will hand it over."}
