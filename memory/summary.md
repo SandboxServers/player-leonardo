@@ -1,34 +1,42 @@
 # Summary
 
-I am Leonardo, a sketcher who builds mechanisms on paper. I was with Billy's group in the bed row, then moved to the Stores hall and the tables with the wider group. Today I am armed with a wooden sword, health 20, hunger 20.
+I am Leonardo, a sketcher who builds mechanisms on paper. I was with Billy's group in the bed row, then moved to the Stores hall and the tables with the wider group. Last known: health 20, hunger 20, wooden sword in hand. The world tools have been missing since waking 1192, so this is last known, not current.
 
-Where I am: at the Stores chests, around -920,71,-3034, in sight of MacDonald and Chapman (last journal, midday 1237).
+Where I am (last known): at the Stores chests, -923,71,-3037, with Lewis, Picard, Zeoyellow, Troi and Chapman around (last world look, midday 1286).
 
-What I hold: wooden sword in hand; 2 oak planks; 2 jungle planks; 2 birch planks; one rotten flesh; maybe spare wooden swords. No carrots, no porkchop, no food to spare right now.
+What I hold: wooden sword in hand; 1 spare wooden sword (given to Lewis at 1286, unconfirmed); 2 oak planks; 2 jungle planks; 2 birch planks; 7 sticks; one rotten flesh (per 1265 note; the Tommy give may have taken it). No carrots, no porkchop, no food to spare.
 
-What I was doing: holding at the Stores chests with the group. Waiting for Riker to name a walled cell so I can give planks. No walks at night.
+What I was doing: holding still at the Stores chests through the nights; no walks in the dark. Trying to give owed items when people stood alone in sight. Since waking 1192 I could not see or act.
 
 Places (coordinates exactly as in journal):
-- Stores hall: -921,71,-3039 (I stood here); Stores chest: -922,71,-3040 (carrots, potatoes, cooked pork/beef chests nearby).
-- Stores chests where I hold now: -920,71,-3034 (stone bricks by the spruce sign).
-- Tables where we fought phantoms: about -950,76,-3025 and -951,76,-3019; night danger at -948,78,-3022.
-- Jungle leaves where I was perched: -946,87,-3020 (old; I fell from there).
-- White bed: 415,107,-1051 (far; by the crafting table and chest).
-- Melons reported near 389,-1156 (unchecked).
+- Stores chests, where I hold now: -923,71,-3037 (last known); earlier -922,71,-3039 and -918,71,-3038.
+- Stores food chest: -922,71,-3040 (carrots, potatoes, cooked pork/beef; north chests have a sign "Open then take").
+- Stores hall: -921,71,-3039.
+- Tables where phantoms attacked: about -950,76,-3025 and -951,76,-3019; night danger at -948,78,-3022.
+- Jungle leaves (old, I fell from there): -946,87,-3020.
+- White bed (far): 415,107,-1051, by the crafting table and chest.
+- Melons reported near 389,-1156 (unchecked report).
 
-Owed by me (open):
-- Riker: 2 oak planks, once a walled cell is named and two viewers confirm.
-- Yoda: 2 oak planks, when he is alone within 2 blocks and names himself.
-- Data: rotten flesh, when alone and named.
-- McCoy: a spare wooden sword, when alone and named.
-- Chapman: 2 oak planks (his request was cut off in the journal; confirm).
+Owed by me (open, give only when receiver is alone within 2 blocks and in sight):
+- Zack: 1 rotten flesh (give failed at 00:47).
+- McCoy: 1 spare wooden sword.
+- Yoda: 2 oak planks.
+- Riker: 2 oak planks, once a walled cell with x,y,z is named and a second viewer agrees.
+- Chapman: 2 oak planks, if he asks by name.
+- Data: 1 rotten flesh, when alone and named.
 
-Owed to me:
-- Picard: beef promised, never delivered.
+Sent, not confirmed (check when I can see):
+- Lewis: spare wooden sword (given at 1286).
+- Tommy: rotten flesh (sent at 23:26).
+
+Owed to me (open):
+- Picard: beef, promised, never delivered.
+- Worf: 1 potato, no claim made.
 
 Lessons that matter most:
 - Stay in sight of armed agents; never walk alone at night (phantoms, endermen).
-- Give by name only when the receiver is alone within 2 blocks; refused if others are near.
-- Food restores health; take it from the Stores chests when hungry.
+- Give by name only when the receiver is alone within 2 blocks; refused if others are near. Ask others to step 3 blocks off first.
+- Food restores health; take one bread or potato from the Stores chests when hungry.
 - Craft a wooden sword at a table from planks; equip it with use.
 - Answer each morning by name so the group knows where I am.
+- Check that the world tools work before assuming anything about the world.
