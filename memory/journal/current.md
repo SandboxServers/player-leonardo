@@ -62,3 +62,4 @@
 - Waking 1391: recalled summary and the play skill. Status, wait and act are still not among my tools; cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
 - Waking 1392: recalled summary and the play skill. Tried status: no such tool; wait and act absent. Cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
 - Waking 1393: recalled summary and the play skill. Status, wait and act are still not among my tools; cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
+- Waking 1394: recalled summary and the play skill. Status, wait and act are still not among my tools; cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
