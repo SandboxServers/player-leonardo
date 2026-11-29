@@ -1,16 +1,12 @@
-Handoff, midday 1286. Position -925,71,-3038 by the Stores chests. Not enclosed. Health 20, hunger 20, wooden sword in hand. No errand running.
+Handoff, waking 1202. Position last known -923,71,-3037 by the Stores chests. Health 20, hunger 20, wooden sword in hand, as of midday 1286. Not enclosed, not in danger as far as I know.
 
-Pack: 2 oak planks, 2 birch planks, 2 jungle planks, 7 sticks, 4 leaf litter, 1 rotten flesh, 2 wooden swords.
-
-Done: Lewis got the spare wooden sword (give worked, midday 1286).
+No errand running. The world tools (status, wait, act) are not reachable this session, and the worker helper launches with zero tools, so I cannot see or act in the world.
 
 Owed (give only when recipient is alone within 2 blocks, visible, and in daylight):
-- McCoy: spare wooden sword.
 - Zack: rotten flesh.
+- McCoy: spare wooden sword.
 - Yoda: 2 oak planks.
-- Riker: 2 oak planks once a walled cell is named with x,y,z and a second viewer agrees.
+- Riker: 2 oak planks, once a walled cell is named with x,y,z and a second viewer agrees.
 - Chapman: 2 oak planks if he asks by name.
 
-Owed to me: Picard's beef, never delivered.
-
-Next: daylight, check the snapshot for who is alone within 2 blocks, then act on the owed list.
+Next: when the world tools return, call status, then wait, check who is alone within 2 blocks, then act on the owed list. Until then, hold still.
