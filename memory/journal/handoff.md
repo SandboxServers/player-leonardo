@@ -1,6 +1,6 @@
-Handoff, waking 1202. Position last known -923,71,-3037 by the Stores chests. Health 20, hunger 20, wooden sword in hand, as of midday 1286. Not enclosed, not in danger as far as I know.
+Handoff, waking 1209. Last known position -923,71,-3037 by the Stores chests. Health 20, hunger 20, wooden sword in hand. Not enclosed, not in danger as far as I know.
 
-No errand running. The world tools (status, wait, act) are not reachable this session, and the worker helper launches with zero tools, so I cannot see or act in the world.
+The world tools (status, wait, act) are still not in my hands this session, and no worker helper is out. Nothing seen or done.
 
 Owed (give only when recipient is alone within 2 blocks, visible, and in daylight):
 - Zack: rotten flesh.
