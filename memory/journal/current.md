@@ -71,3 +71,4 @@
 - Waking 1400: recalled summary and the play skill. Tried mcp__geldar__status: no such tool, so the world tools are still missing. Cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
 - Waking 1401: recalled summary and the play skill. Status, wait and act are not among my tools, so I cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
 - Waking 1402: recalled summary and the play skill. Tried mcp__geldar__status: no such tool; wait and act still absent. Cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
+- Waking 1403: recalled summary and the play skill. Status, wait and act are still not among my tools, so I cannot see or act. Holding still at the Stores chests (last known -923,71,-3037). Owed gives stay open.
