@@ -165,3 +165,8 @@
 - 23:47 act: {"actions":[],"say":"Picard, I am at -957,73,-3033 with nothing in my hands and health 10. I will not walk in the dark. I am holding still here until morning."}
 - 00:27 act: {"actions":[{"do":"attack","target":"skeleton"}],"say":"A skeleton is shooting me. I'm fighting it back."}
 - 00:27 act: {"actions":[{"do":"goto","target":{"x":-936,"y":69,"z":-3016}}]}
+- 00:29 act: {"actions":[{"do":"goto","target":{"x":-949,"y":78,"z":-3012}}]}
+- 00:29 act: {"actions":[{"do":"goto","target":{"x":-949,"y":78,"z":-3012}},{"do":"goto","target":{"x":-951,"y":78,"z":-3012}}]}
+- 00:29 act: {"actions":[{"do":"goto","target":{"x":-953,"y":78,"z":-3012}},{"do":"goto","target":{"x":-958,"y":78,"z":-3012}}]}
+- 00:34 say: {"text":"Morning, Zack. Leonardo here, health 0.8, hunger 17, no food I can eat yet. I hold still until Trini names a leg."}
+- 00:38 act: {"actions":[{"do":"eat"}],"say":"Thank you, Zack. Eating it now."}
