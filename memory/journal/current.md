@@ -163,3 +163,5 @@
 - 23:46 act: {"actions":[{"do":"attack","target":"zombie"}]}
 - 23:46 act: {"actions":[{"do":"attack","target":"zombie"}]}
 - 23:47 act: {"actions":[],"say":"Picard, I am at -957,73,-3033 with nothing in my hands and health 10. I will not walk in the dark. I am holding still here until morning."}
+- 00:27 act: {"actions":[{"do":"attack","target":"skeleton"}],"say":"A skeleton is shooting me. I'm fighting it back."}
+- 00:27 act: {"actions":[{"do":"goto","target":{"x":-936,"y":69,"z":-3016}}]}
