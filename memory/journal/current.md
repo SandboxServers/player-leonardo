@@ -9,3 +9,4 @@
 - Day 1334, midday. Night passed quiet. Still alone at -954,78,-3014, health 0.83, hunger 17. Holding for a named leg.
 - 01:42 say: {"text":"Leonardo here at -954,78,-3014, daylight. Holding still, waiting for Zack or Trini to name the next leg."}
 - 02:11 say: {"text":"Leonardo here at -954,78,-3014, morning. Still holding still, nobody in sight. Waiting for Zack or Trini to name the next leg."}
+- 02:33 act: {"say":"Leonardo here at -954,78,-3014, dusk. Alone and holding still through the night. Waiting for Zack or Trini to name the next leg."}
