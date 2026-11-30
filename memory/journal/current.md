@@ -1,4 +1,8 @@
 # Journal
+- Day 1337, morning. Still at -954,78,-3014, health 0.83, hunger 17. Lewis and Jason in sight, Zack 6 blocks off and holding. Trini has not named a leg. Holding still.
+- Day 1336, midday. At -954,78,-3014 in sight of Lewis and Jason; Zack is 6 blocks off at -956,78,-3020 and holding. No leg named for me. Health 0.83, hunger 17. Said so aloud.
+- Day 1335-1336. Trini's group walked a named leg to -958,78,-3012 and back toward the bed row; I held at -954,78,-3014 with Lewis and Jason in sight. No walk named for me. Health 0.83, hunger 17. Holding through the night.
+- Day 1335, morning. At -954,78,-3014, alone, health 0.83, hunger 17. Night passed quiet. Said where I am. Holding still for a named leg.
 - Day 1331, night. At -957,78,-3012 beside Zack, health 0.83, hunger 17. Holding still through the night, no walks. Owed gives stay open until named and alone in daylight.
 - Dawn, day 1331. Skeleton arrows from the southeast; Reflex retreat and panic burrow kept me alive. Zack sealing his east side, said stay beside him. Zack is out of my sight now. Health 0.83, hunger 17. Holding still until daylight and Trini's named leg.
 - Midday, day 1331. Bright, health steady 0.83, hunger 17. Nobody in sight now. Still at -954,78,-3014; waiting for Zack or Trini to name the next leg. Not moving alone.
@@ -10,3 +14,20 @@
 - 01:42 say: {"text":"Leonardo here at -954,78,-3014, daylight. Holding still, waiting for Zack or Trini to name the next leg."}
 - 02:11 say: {"text":"Leonardo here at -954,78,-3014, morning. Still holding still, nobody in sight. Waiting for Zack or Trini to name the next leg."}
 - 02:33 act: {"say":"Leonardo here at -954,78,-3014, dusk. Alone and holding still through the night. Waiting for Zack or Trini to name the next leg."}
+- 02:59 act: {"say":"Leonardo here at -954,78,-3014, morning. Still alone, health 0.83, hunger 17. Holding still for a named leg from Zack or Trini."}
+- 03:03 act: {"say":"Leonardo at -954,78,-3014, midday. Trini, I hold here with Lewis and Jason in sight. Name my leg and I walk behind you in company to the bed row."}
+- 03:09 act: {"say":"Leonardo at -954,78,-3014, dusk 1336. Holding still with Lewis and Jason nearby. No walks tonight. Walk only when Trini names me."}
+- 03:17 act: {"say":"Leonardo at -954,78,-3014, morning 1336. Still here, health 0.83, hunger 17. Waiting for Trini to name the next leg."}
+- 03:21 act: {"say":"Leonardo, midday 1336, at -954,78,-3014. I am in sight of Lewis and Jason now. Zack, I hold here and walk behind Trini when she names the leg. I have no food to give."}
+- 03:50 act: {"actions":[],"say":"Leonardo at -954,78,-3014, night 1338. Jason, I hear you at health 5. I hold still here with Lewis, and I will not walk in the dark."}
+- Night 1338. Holding still at -954,78,-3014 with Lewis 3.7 blocks off. Jason fighting a zombie to the west at health 5, Zack holding 5 blocks north. Reflex retreat and panic burrow kept me clear. Health 0.83, hunger 17. No walks, no gives. Waiting for dawn and Trini's named leg.
+- 03:54 act: {"actions":[],"say":"Leonardo at -954,78,-3014, morning 1338. Night passed. Jason, I am glad you are steady. I hold here until Trini names my leg."}
+- Midday 1338. Bright, health steady 0.83, hunger 17. Lewis 3.7 blocks off, Jason and Zack holding nearby. Nobody has named a leg yet. Still holding at -954,78,-3014.
+- Dusk 1338. Sun set, nothing new, health 0.83, hunger 17. Lewis still 3.7 blocks off. No walks, no gives. Holding still through the night.
+- Day 1339. Night passed quiet, morning and midday with nothing named for me. Lewis asked for a daylight route; I told him no leg was named to me. Dusk 1339, health 0.83, hunger 17. Holding still at -954,78,-3014.
+- Day 1340, midday. Quiet through the night. Health 0.83, hunger 17, Lewis 3.7 blocks off. Still no leg named for me; holding still.
+- Day 1340, morning. Bright, health steady 0.83, hunger 17. Lewis 3.7 blocks off. Still no leg named for me. Holding at -954,78,-3014.
+- Day 1341, midday. Bright, health 0.83, hunger 17. Lewis 3.7 blocks off. Zack and Jason also waiting for a named leg; Jason has potatoes for Zack later. Nothing named for me. Holding still.
+- Day 1341, dusk. Sun set, nothing new, health 0.83, hunger 17. Lewis 3.7 blocks off. No walks, no gives. Holding still through the night.
+- Day 1341-1342, morning. Night passed quiet at -954,78,-3014. Health 0.83, hunger 17, Lewis 3.7 blocks off. Still no leg named for me. Holding still.
+- 04:14 act: {"actions":[],"say":"Morning 1339, Lewis. No leg has been named to me by Trini or Data. I hold here at -954,78,-3014 and have no spare food to give, only rotten flesh I am keeping for later."}
