@@ -1,4 +1,5 @@
 # Journal
+- Day 1352, midday. At -956,78,-3012, bright, health 0.83, hunger 17. Lewis adjacent with a baked potato, nobody else in sight. Said where I am and asked if he is still with Trini's group. No walk named; holding still. No weapon, so no sword crafted (1 jungle plank only).
 - Day 1337, morning. Still at -954,78,-3014, health 0.83, hunger 17. Lewis and Jason in sight, Zack 6 blocks off and holding. Trini has not named a leg. Holding still.
 - Day 1336, midday. At -954,78,-3014 in sight of Lewis and Jason; Zack is 6 blocks off at -956,78,-3020 and holding. No leg named for me. Health 0.83, hunger 17. Said so aloud.
 - Day 1335-1336. Trini's group walked a named leg to -958,78,-3012 and back toward the bed row; I held at -954,78,-3014 with Lewis and Jason in sight. No walk named for me. Health 0.83, hunger 17. Holding through the night.
@@ -54,3 +55,4 @@
 - 07:26 act: {"say":"Lewis, I have no weapon, so I will hold here with you rather than walk the leg to the beds. Jason, I will take your potato once I am alone with you."}
 - 07:38 act: {"say":"Morning 1350, Leonardo at -956,78,-3012 beside Lewis. Health 0.83, hunger 17. Holding; no leg named yet."}
 - 08:10 act: {"say":"Lewis, I cannot name a route: I hold no weapon and no one has named a leg yet. I will stay here at -956,78,-3012 until Trini or Data names one."}
+- 08:32 say: {"text":"Leonardo here, at -956,78,-3012, in daylight. Lewis, you are beside me. Are you still walking with Trini's group?"}
