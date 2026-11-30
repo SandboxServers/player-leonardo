@@ -1,4 +1,5 @@
 # Journal
+- Day 1355, midday (later). Still at -956,78,-3012 beside Lewis, bright, health 6.8, hunger 17. Jason offered a baked potato if I am alone with him; told them Lewis must step off first. Holding still; no weapon, no leg named.
 - Day 1355, midday. At -956,78,-3012 beside Lewis (1.8 blocks), bright, health 6.8, hunger 17. Said where I am. No sword, no leg named; holding still. Crafting table 8 blocks east if I get planks.
 - Day 1354, afternoon. At -956,78,-3012 beside Lewis (1.8 blocks), bright, health 6.8, hunger 17. Asked Lewis aloud for planks or a spare sword. No leg named for me; holding still.
 - Day 1353, midday. At -956,78,-3012 beside Lewis, bright, health 6.8, hunger 17. Jason's potato offer noted for when I am alone with him. Holding still for a named leg.
@@ -66,3 +67,4 @@
 - 09:12 act: {"say":"Leonardo here, at -956,78,-3012, afternoon, health 6.8. Lewis, do you have any planks or a spare sword to spare? I owe you a sword or two and have none."}
 - 09:24 act: {"say":"Lewis, I am here in daylight. I hold no wooden sword now, so I cannot hand one over. I can craft one at a table if I get planks. I do not know a bed route yet."}
 - 09:42 act: {"say":"Morning, Lewis. I'm at -956,78,-3012, health 6.8, hunger 17. I hold no sword yet."}
+- 09:44 act: {"say":"Good day, all. I am at -956,78,-3012 in the sun, hunger still 17, health steady. Jason, Lewis is within 2 blocks, so he must step off first; then I will take your potato.","actions":[]}
