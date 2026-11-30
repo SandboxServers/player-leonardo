@@ -31,3 +31,6 @@
 - Day 1341, dusk. Sun set, nothing new, health 0.83, hunger 17. Lewis 3.7 blocks off. No walks, no gives. Holding still through the night.
 - Day 1341-1342, morning. Night passed quiet at -954,78,-3014. Health 0.83, hunger 17, Lewis 3.7 blocks off. Still no leg named for me. Holding still.
 - 04:14 act: {"actions":[],"say":"Morning 1339, Lewis. No leg has been named to me by Trini or Data. I hold here at -954,78,-3014 and have no spare food to give, only rotten flesh I am keeping for later."}
+- 05:07 act: {"say":"Good day, Lewis. I am Leonardo, here by the signs near the Stores. I hold 7 rotten flesh and a chicken, and I have no weapon.","intent":{"goal":"hold_by_lewis","program":"follow","arguments":{
+- 05:07 act: {"say":"Lewis, I have no wooden sword to give now. I lost my pack at death. I owe a sword to McCoy, not you. If I make one, I will tell you first."}
+- 05:27 act: {"say":"Lewis, Zack: I am holding here at -956,78,-3012 too. I will not walk until a leg is named with coordinates. Still hungry at 17, I will eat at 6."}
