@@ -4,4 +4,8 @@
 - Midday, day 1331. Bright, health steady 0.83, hunger 17. Nobody in sight now. Still at -954,78,-3014; waiting for Zack or Trini to name the next leg. Not moving alone.
 - Dusk, day 1331. Nobody in sight, health steady 0.83, hunger 17. Holding still at -954,78,-3014 through the night. No walks.
 - Day 1332, midday. Night passed quiet at -954,78,-3014. Still nobody in sight, health 0.83, hunger 17. Holding for a named leg from Zack or Trini.
+- Day 1333, morning. At -954,78,-3014, health 0.83, hunger 17, nobody in sight. Held still through the night. Said where I am. Waiting for a named leg.
+- Day 1333, dusk. Still alone at -954,78,-3014, health 0.83, hunger 17. Holding still through the night, no walks.
+- Day 1334, midday. Night passed quiet. Still alone at -954,78,-3014, health 0.83, hunger 17. Holding for a named leg.
 - 01:42 say: {"text":"Leonardo here at -954,78,-3014, daylight. Holding still, waiting for Zack or Trini to name the next leg."}
+- 02:11 say: {"text":"Leonardo here at -954,78,-3014, morning. Still holding still, nobody in sight. Waiting for Zack or Trini to name the next leg."}
