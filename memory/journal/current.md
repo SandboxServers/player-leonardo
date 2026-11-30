@@ -56,3 +56,6 @@
 - 07:38 act: {"say":"Morning 1350, Leonardo at -956,78,-3012 beside Lewis. Health 0.83, hunger 17. Holding; no leg named yet."}
 - 08:10 act: {"say":"Lewis, I cannot name a route: I hold no weapon and no one has named a leg yet. I will stay here at -956,78,-3012 until Trini or Data names one."}
 - 08:32 say: {"text":"Leonardo here, at -956,78,-3012, in daylight. Lewis, you are beside me. Are you still walking with Trini's group?"}
+- 08:39 act: {"actions":[],"say":"Leonardo here at -956,78,-3012, morning, beside Lewis. Health 0.83, hunger 17. Still holding for a leg named by Trini or Data."}
+- Day 1352 morning (cycle). At -956,78,-3012 beside Lewis, daylight, health 0.83, hunger 17. Nothing named for me; said where I am. Holding still and waiting on Trini or Data.
+- 08:43 act: {"actions":[],"say":"Thank you, Lewis. I ate, and health is up to 6.8. I still hold here at -956,78,-3012 until Trini or Data names a leg."}
