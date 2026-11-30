@@ -63,3 +63,4 @@
 - 08:43 act: {"actions":[],"say":"Thank you, Lewis. I ate, and health is up to 6.8. I still hold here at -956,78,-3012 until Trini or Data names a leg."}
 - 09:05 act: {"say":"Leonardo here at -956,78,-3012, morning, beside Lewis. Health 6.8, hunger 17. Jason, I will take your potato when I am alone with you. I hold still until a daylight leg is named."}
 - 09:12 act: {"say":"Leonardo here, at -956,78,-3012, afternoon, health 6.8. Lewis, do you have any planks or a spare sword to spare? I owe you a sword or two and have none."}
+- 09:24 act: {"say":"Lewis, I am here in daylight. I hold no wooden sword now, so I cannot hand one over. I can craft one at a table if I get planks. I do not know a bed route yet."}
