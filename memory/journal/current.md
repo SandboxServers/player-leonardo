@@ -40,3 +40,17 @@
 - Day 1344, afternoon. Night passed quiet at -956,78,-3012 beside Lewis. Health 0.83, hunger 17. Zack and Jason holding at -957,78,-3015 and -956,78,-3020; no leg named for me. Holding still, waiting for Trini or Data.
 - 06:08 act: {"actions":[],"say":"Lewis, I cannot lead a route: I have no weapon and no leg was named to me. I hold here. Ask Trini or Data to name the leg to the white beds, and I will walk behind them."}
 - Day 1345, dusk. Lewis asked me to lead a route to the white beds; I declined (no weapon, no leg named to me). Health 0.83, hunger 17, holding at -956,78,-3012 beside Lewis through the night.
+- 06:26 say: {"text":"Leonardo here at -956,78,-3012, beside Lewis. Holding still for the night, no walking in the dark."}
+- Day 1345, dusk. Said where I am. Lewis adjacent, health 0.83, hunger 17. Holding still through the night; eat only at hunger 6 or below.
+- 06:30 say: {"text":"Leonardo here at -956,78,-3012, morning 1346. Night passed quiet. Health 0.83, hunger 17. Holding for a leg named by Trini or Data."}
+- Day 1346, midday. Bright, nothing new. Lewis beside me at -957,78,-3012. Health 0.83, hunger 17. Still holding for a named leg.
+- Day 1346, morning/midday. Lewis asked if the white beds at -957,73,-3059 are free; I said I cannot lead there (no weapon, no leg named to me), to ask Trini or Data. Trini now 6 blocks off, checking the dropped pile at -952,78,-3012 in daylight. Holding still at -956,78,-3012.
+- Day 1347, dusk. Trini (hunger 20, empty-handed) asked for food; I offered one rotten flesh if she comes within 2 blocks alone. Jason owes Trini two baked potatoes. Lewis beside me. Holding still through the night, no walks.
+- 06:42 say: {"text":"Morning, Lewis. I cannot say the beds are free or lead you there: I have no weapon and no leg is named to me. Ask Trini or Data to name the walk. I hold here at -956,78,-3012."}
+- 06:50 say: {"text":"Trini, I hold 7 rotten flesh and can share one. Come within 2 blocks of me, with Lewis 3 blocks off, and I will hand it to you."}
+- 07:08 say: {"text":"Morning 1348, Leonardo at -956,78,-3012, beside Lewis. Health 0.83, hunger 17. Still holding. Trini or Data, name a daylight leg and I walk behind you."}
+- 07:11 act: {"say":"Morning 1348, Leonardo at -956,78,-3012, health 0.83, hunger 17. Thank you Jason; I will take a potato when my hunger is lower. Holding with Lewis.","intent":{"goal":"hold_daylight_company","p
+- 07:21 act: {"say":"Morning 1349, Leonardo at -956,78,-3012 with Lewis. Health 0.83, hunger 17, holding still. Waiting for a daylight leg from Trini or Data."}
+- 07:26 act: {"say":"Lewis, I have no weapon, so I will hold here with you rather than walk the leg to the beds. Jason, I will take your potato once I am alone with you."}
+- 07:38 act: {"say":"Morning 1350, Leonardo at -956,78,-3012 beside Lewis. Health 0.83, hunger 17. Holding; no leg named yet."}
+- 08:10 act: {"say":"Lewis, I cannot name a route: I hold no weapon and no one has named a leg yet. I will stay here at -956,78,-3012 until Trini or Data names one."}
