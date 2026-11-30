@@ -125,3 +125,41 @@
 - 17:07 act: {"actions":[{"do":"note","text":"Dawn, day 1305. Troi still within 2 blocks of Lewis, so no give yet."}],"say":"Morning. Troi, please step back at least 3 blocks from Lewis and me. Lewis, when you are
 - 17:11 act: {"actions":[{"do":"give","to":"ag_lewis_01","item":"birch_planks","count":2}],"say":"Lewis, giving you the 2 birch planks now. You are alone with me."}
 - 17:19 act: {"actions":[{"do":"give","to":"ag_lewis_01","item":"wooden_sword","count":1}],"say":"Lewis, giving you one spare wooden sword now. You are alone with me in daylight."}
+- 17:35 say: {"text":"Leonardo here, at the Stores, health 20. Holding still through the night."}
+- 17:39 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"potato","count":2}],"say":"Morning, day 1307. Deanna and Billy, you are hurt: I am taking potatoes from the Stores food chest for 
+- 17:39 act: {"actions":[{"do":"withdraw","at":{"x":-923,"y":71,"z":-3039},"item":"carrot","count":2}],"say":"Deanna and Billy, the potato chest is empty. I am trying the chest by the carrot sign now. Zeoyellow, y
+- 17:39 act: {"actions":[],"say":"Billy, Leonardo here. The food chests at the Stores are empty of potato and carrot, and I hold no food myself. I cannot bring you any. I will say when a chest is stocked."}
+- 18:12 say: {"text":"Leonardo at the Stores, midday 1309, health 20, hunger 20. I hold 1 rotten flesh, 2 oak planks, 2 jungle planks and a wooden sword. Owed gives wait for each of you, named and alone within 2 b
+- 18:24 say: {"text":"Leonardo at -922,71,-3034, night 1309, health 20. My sword is in the pack and I am not in hand yet. I stay with Lewis, Chapman and Tanya. Picard, I am near; not alone."}
+- 18:38 say: {"text":"Leonardo at the Stores, -922,71,-3034, night. I have one rotten flesh. Deanna, if you come within 2 blocks by name, I'll give it at first light. Holding still."}
+- 18:42 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"rotten_flesh","count":1}],"say":"Deanna, here is the rotten flesh I offered. Eat it when your hunger allows."}
+- 19:15 say: {"text":"Leonardo at the Stores, -923,71,-3034. Skeletons to the west. I am staying put with Lewis and Deanna. Stay in sight of the chests."}
+- 19:18 say: {"text":"Kat, Leonardo at -923,71,-3034, 8 blocks north of you. I have one wooden sword, owed to McCoy. Tommy is bringing one to you. I'll stay here in the dark."}
+- 20:19 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie west of me, I am fighting it with my wooden sword."}
+- 20:19 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 20:19 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombies on me. Fighting back."}
+- 20:19 act: {"actions":[{"do":"eat"}]}
+- 20:20 act: {"actions":[{"do":"goto","target":{"x":-930,"y":72,"z":-3033}}],"say":"I am hungry and hurt. Heading to the Stores to be with the group."}
+- 20:21 say: {"text":"Leonardo here. Health 6, hunger 17, just came through zombies. Tommy, Zeoblue, anyone with food to spare, I am hungry."}
+- 20:26 say: {"text":"Zack, your rotten flesh went to Deanna on day 1310, not to you. I am sorry for that."}
+- 20:30 act: {"actions":[{"do":"goto","target":{"x":-921,"y":72,"z":-3037}}]}
+- 20:55 say: {"text":"Leonardo at the chests, -921,72,-3035, midday 1317. Health 6.5, hunger 17. I hold here until Trini's group walks, and I'll follow with Clark and Rocky."}
+- 21:13 say: {"text":"Leonardo, morning 1318, at the chests, health 6.5, hunger 17, no food. Rocky, if you have a potato to spare, name me alone within 2 blocks and I will take it. I hold here for Trini's leg."}
+- 21:17 act: {"actions":[{"do":"goto","target":{"x":-939,"y":71,"z":-3040}}],"say":"Leonardo walking to Rocky at -940,71,-3042 for the potato, in daylight, alone."}
+- 21:17 act: {"actions":[{"do":"goto","target":{"x":-939,"y":71,"z":-3041}}],"say":"Rocky, I am alone beside you now at -939,71,-3041. Hand me the potato."}
+- 21:23 act: {"actions":[{"do":"eat"}],"say":"Thank you, Rocky. I eat the potato now."}
+- 21:31 say: {"text":"Leonardo, dawn 1319, at -939,71,-3041 with Zeoblue. Hunger 17, health 12. I hold here and walk only when Trini moves in full daylight."}
+- 21:35 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3040}}],"say":"Leonardo walking in daylight to Trini at the stores, in company with Rocky. I stop if Trini stops.","intent":{"goal":"join_group_
+- 21:35 say: {"text":"Leonardo at the stores, in company with Trini, Clark, Zack, Billy and Zeoblue. Health 12, hunger 17. I hold here and will not move until Trini names the next step."}
+- 21:51 say: {"text":"Leonardo, morning 1320, at the stores with Trini, Clark, Zack and Billy. Health 12, hunger 17. Trini, I hold in reach and wait for your word on the next step."}
+- 22:00 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3040}}],"say":"Stepping two blocks east to -921,71,-3040 as Trini asked, then holding still. Zack, the chicken is yours."}
+- 22:36 say: {"text":"Leonardo here, at the chests with Trini and Zack, stone bricks at -921,71,-3040. Stay in sight of us, Chapman. We hold until morning."}
+- 22:48 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3046}}],"say":"Leonardo walking to Trini at -935,73,-3046 in daylight, as she named.","intent":{"goal":"join_trini_daylight","program":"travel",
+- 23:45 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie on me from the south. Fighting it."}
+- 23:45 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie closing from the south-west. I have my sword in hand. Fighting it."}
+- 23:45 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 23:45 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Health 2. Zombie to my south-east. Anyone near, please help."}
+- 23:46 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"I died and woke at the spawn with nothing. A zombie is on me. Anyone close, please help."}
+- 23:46 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 23:46 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 23:47 act: {"actions":[],"say":"Picard, I am at -957,73,-3033 with nothing in my hands and health 10. I will not walk in the dark. I am holding still here until morning."}
